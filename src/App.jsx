@@ -5,6 +5,7 @@ import Nav from './components/Nav.jsx';
 import Hero from './components/Hero.jsx';
 import Marquee from './components/Marquee.jsx';
 import Projects from './components/Projects.jsx';
+import Anatomy from './components/Anatomy.jsx';
 import Experience from './components/Experience.jsx';
 import Skills from './components/Skills.jsx';
 import Contact from './components/Contact.jsx';
@@ -28,6 +29,7 @@ export default function App() {
       <main id="main">
         <Hero />
         <Marquee />
+        <Anatomy />
         <Projects />
         <Experience />
         <Skills />

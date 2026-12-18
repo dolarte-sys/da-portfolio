@@ -4,7 +4,7 @@
 const asset = (path) => `${import.meta.env.BASE_URL}${path}`;
 
 export const profile = {
-  name: 'David Rey Olarte',
+  name: 'David Olarte',
   firstName: 'David',
   title: 'Full-Stack Software Engineer',
   location: 'Metro Manila, Philippines',
@@ -15,8 +15,10 @@ export const profile = {
   yearsExperience: '8+',
   // Photo lives in public/images; swap the file or change this path.
   photo: asset('images/profile.jpg'),
+  // Hero headline: `lead` in cream, `accent` in orange. Keep it short; it is the first thing a recruiter reads.
+  headline: { lead: 'I build software that', accent: 'ends manual work.' },
   summary:
-    'I build web applications with React, Next.js, Node.js and TypeScript — across healthcare, finance, e-commerce and banking. Lately I have been going deeper into API integrations, authentication and running services in production.',
+    'Full-stack engineer with 8+ years in React, Next.js, Node.js and TypeScript. I built a payroll tool that now pays salaries out through Wise, and led PathGate, an identity platform in production for Swiss clients. Open to remote roles.',
 };
 
 export const marquee = [
@@ -67,6 +69,7 @@ export const projects = [
 export const experience = [
   {
     company: 'digital media factory AG',
+    short: 'digital media factory', // label in the career chart
     location: 'Switzerland (Remote)',
     role: 'Product Owner & Software Engineer',
     period: 'Sep 2025 – Present',
@@ -78,6 +81,7 @@ export const experience = [
   },
   {
     company: 'Theodore Drew and Associates',
+    short: 'Theodore Drew', // label in the career chart
     location: 'Philippines',
     role: 'Full Stack Developer',
     period: 'Feb 2024 – Aug 2025',
@@ -89,6 +93,7 @@ export const experience = [
   },
   {
     company: 'Symph, Inc.',
+    short: 'Symph', // label in the career chart
     location: 'Philippines',
     role: 'Full Stack Developer',
     period: 'May 2022 – Jun 2023',
@@ -100,6 +105,7 @@ export const experience = [
   },
   {
     company: 'AXA Philippines',
+    short: 'AXA Philippines', // label in the career chart
     location: 'Philippines',
     role: 'Application Engineer (Project-Based)',
     period: 'Apr 2021 – Sep 2021',
@@ -111,6 +117,7 @@ export const experience = [
   },
   {
     company: 'digital media factory AG',
+    short: 'digital media factory', // label in the career chart
     location: 'Switzerland (Remote)',
     role: 'Web Developer',
     period: 'Feb 2018 – Dec 2021',
@@ -122,6 +129,7 @@ export const experience = [
   },
   {
     company: 'Diebold Nixdorf',
+    short: 'Diebold Nixdorf', // label in the career chart
     location: 'Philippines',
     role: 'Associate Software Engineer',
     period: 'Jul 2017 – Dec 2017',
@@ -154,11 +162,6 @@ export const education = {
   degree: 'Bachelor of Science in Information Technology',
   period: '2013 – 2017',
 };
-
-export const languages = [
-  { name: 'English', level: 'Professional' },
-  { name: 'Filipino', level: 'Native' },
-];
 
 // Neural-network view of the skills (Skills section).
 // Layers run left → right; the last layer is what the skills add up to.
@@ -199,4 +202,73 @@ export const network = {
     ['Grafana', 'Production ops'],
     ['Cypress', 'Web apps'],
   ],
+};
+
+// "Anatomy" section: one of my apps taken apart layer by layer, top to bottom.
+// The mock screen is the payroll tool; each layer gets a card that links to the matching part of the page.
+export const anatomy = {
+  eyebrow: 'Anatomy',
+  title: 'From pixel to',
+  titleAccent: 'production.', // shown in orange
+  text: 'An app is more than the screen you click. Keep scrolling: the interface comes apart into the layers I design, build and run, from what you see down to production.',
+  layers: [
+    {
+      id: 'interface', layer: 'Interface', title: 'Front ends people use every day',
+      short: 'Dashboards and customer-facing apps in React, Next.js and Angular, like the payroll tool HR runs every month.',
+      stack: ['React', 'Next.js', 'Angular'], href: '#work', cta: 'See the projects',
+    },
+    {
+      id: 'tests', layer: 'Tests', title: 'Checked before it ships',
+      short: 'End-to-end tests in Cypress on BrowserStack plus Jest, so a release doesn’t break the paths people rely on.',
+      stack: ['Cypress', 'Jest', 'BrowserStack'], href: '#experience', cta: 'See where',
+    },
+    {
+      id: 'api', layer: 'API', title: 'Typed APIs in TypeScript',
+      short: 'Node.js services, GraphQL schemas and Directus as a headless CMS, with REST where it fits better.',
+      stack: ['Node.js', 'GraphQL', 'Directus'], href: '#skills', cta: 'See the skills',
+    },
+    {
+      id: 'auth', layer: 'Auth', title: 'Identity & access',
+      short: 'SAML and OIDC single sign-on, short-lived JWTs and group-based access, the core of PathGate, which I led.',
+      stack: ['SAML SSO', 'OIDC', 'JWT', 'OpenIAM'], href: '#work', cta: 'See PathGate',
+    },
+    {
+      id: 'integrations', layer: 'Integrations', title: 'The glue between systems',
+      short: 'Wise for bulk payouts, Microsoft Graph, Salesforce, Google Workspace and Bullhorn: the parts that remove manual work.',
+      stack: ['Wise API', 'Microsoft Graph', 'Salesforce'], href: '#work', cta: 'See the projects',
+    },
+    {
+      id: 'data', layer: 'Data', title: 'Data that stays consistent',
+      short: 'Relational schemas in PostgreSQL and real-time data in Firebase, modelled so reports and reconciliation add up.',
+      stack: ['PostgreSQL', 'Firebase'], href: '#skills', cta: 'See the skills',
+    },
+    {
+      id: 'ops', layer: 'Ops', title: 'I run what I ship',
+      short: 'Docker on Linux and AWS, Grafana monitoring and alerting, encrypted off-site backups and root-cause analysis.',
+      stack: ['Docker', 'AWS', 'Grafana', 'restic'], href: '#work', cta: 'See PathGate ops',
+    },
+  ],
+  mock: {
+    url: 'hr.example.com/payroll',
+    brand: 'Payroll',
+    nav: ['Runs', 'People', 'Reports'],
+    heroEyebrow: 'March 2026 run',
+    heroTitle: 'Ready to pay out',
+    heroText: '48 transfers checked against HR data and live exchange rates.',
+    heroCta: 'Pay out via Wise',
+    tiles: [['Transfers', '48'], ['Total', 'CHF 212,400'], ['Failed', '0']],
+    tests: ['Navigation', 'Payroll summary', 'Pay-out button', 'Notifications', 'Stat cards'],
+    testsSummary: 'cypress run · 42 passing',
+    request: 'POST /graphql · 200 OK · 84 ms',
+    flow: ['HR data', 'FX quote', 'Wise transfer', 'Reconcile'],
+    call: ['POST /transfers', '48 created in bulk', '201 Created'],
+    alsoConnected: ['Microsoft Graph', 'Salesforce', 'Google Workspace', 'Bullhorn'],
+    auth: ['SAML / OIDC single sign-on', 'Short-lived signed JWTs', 'Group-based access', 'Secrets stay server-side'],
+    authStatus: 'Session verified',
+    table: 'payouts',
+    tableHead: ['employee', 'amount', 'status'],
+    rows: [['A. Cruz', 'CHF 4,250', 'paid'], ['M. Santos', 'CHF 3,980', 'paid'], ['J. Reyes', 'EUR 3,600', 'pending'], ['K. Lim', 'CHF 5,120', 'paid']],
+    servers: ['web · docker', 'api · docker', 'postgres', 'backup · restic'],
+    monitoring: 'Grafana · all checks green',
+  },
 };

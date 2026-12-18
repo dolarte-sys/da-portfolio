@@ -16,7 +16,7 @@ function Flow({ steps }) {
 
 export default function Projects() {
   return (
-    <Section id="work" num="01" eyebrow="Selected work" title="Recent projects">
+    <Section id="work" num="02" eyebrow="Selected work" title="Recent projects">
       <div className="projects">
         {projects.map((p, idx) => (
           <article key={p.name} className="project">

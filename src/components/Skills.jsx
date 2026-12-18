@@ -4,7 +4,7 @@ import { skills } from '../data.js';
 
 export default function Skills() {
   return (
-    <Section id="skills" num="03" eyebrow="Toolbox" title="Technical skills">
+    <Section id="skills" num="04" eyebrow="Toolbox" title="Technical skills">
       <SkillNetwork />
 
       <h3 className="skills-subhead">Full stack, by category</h3>

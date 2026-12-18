@@ -1,4 +1,4 @@
-# David Rey Olarte — Portfolio
+# David Olarte — Portfolio
 
 Personal portfolio site built with React, Vite and GSAP.
 

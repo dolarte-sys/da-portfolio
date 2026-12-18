@@ -120,23 +120,7 @@ export function setupAnimations() {
       });
     });
 
-    // ---------- Experience timeline ----------
-    gsap.fromTo(
-      '.timeline-progress',
-      { scaleY: 0 },
-      {
-        scaleY: 1,
-        ease: 'none',
-        scrollTrigger: { trigger: '.timeline', start: 'top 70%', end: 'bottom 70%', scrub: 0.5 },
-      }
-    );
-    gsap.utils.toArray('.job').forEach((job) => {
-      gsap.from(job, {
-        x: -40,
-        autoAlpha: 0,
-        scrollTrigger: { trigger: job, start: 'top 82%' },
-      });
-    });
+    // ---------- Experience: chart and ledger animate in Experience.jsx ----------
     gsap.from('.extra', {
       y: 40,
       autoAlpha: 0,

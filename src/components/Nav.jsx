@@ -3,6 +3,7 @@ import { profile } from '../data.js';
 import ThemeToggle from './ThemeToggle.jsx';
 
 const links = [
+  { href: '#anatomy', label: 'Anatomy' },
   { href: '#work', label: 'Work' },
   { href: '#experience', label: 'Experience' },
   { href: '#skills', label: 'Skills' },

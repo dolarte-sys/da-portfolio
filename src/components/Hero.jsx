@@ -9,11 +9,10 @@ export default function Hero() {
           <p className="hero-kicker">
             <span className="dot" aria-hidden="true" /> {profile.title} · {profile.location}
           </p>
-          <h1 aria-label="I build web apps that quietly remove manual work.">
+          <h1 aria-label={`${profile.headline.lead} ${profile.headline.accent}`}>
             <span aria-hidden="true">
-              <SplitWords text="I build web apps that" />{' '}
-              <em><SplitWords text="quietly remove" /></em>{' '}
-              <SplitWords text="manual work." />
+              <SplitWords text={profile.headline.lead} />{' '}
+              <em><SplitWords text={profile.headline.accent} /></em>
             </span>
           </h1>
           <p className="hero-lede">{profile.summary}</p>
