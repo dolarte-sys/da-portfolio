@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" opacity=".07"/>
+    </pattern>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#e07a3f" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#e07a3f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hub" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d0612a"/>
+      <stop offset="1" stop-color="#6e2a0e"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#000" flood-opacity=".4"/>
+    </filter>
+  </defs>
+  <rect width="800" height="520" fill="#17130f"/>
+  <rect width="800" height="520" fill="url(#dots)"/>
+  <circle cx="400" cy="250" r="190" fill="url(#glow)"/>
+
+  <!-- connectors -->
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <path d="M214 250 C 280 250, 300 250, 340 250" stroke="#e07a3f" stroke-dasharray="2 7"/>
+    <path d="M462 230 C 520 200, 540 130, 590 124" stroke="#f2c48d" stroke-dasharray="2 7"/>
+    <path d="M466 250 C 520 250, 540 250, 590 250" stroke="#f2c48d" stroke-dasharray="2 7"/>
+    <path d="M462 270 C 520 300, 540 370, 590 376" stroke="#f2c48d" stroke-dasharray="2 7"/>
+  </g>
+
+  <!-- HR source -->
+  <g transform="translate(46 178)" filter="url(#sh)">
+    <rect width="168" height="144" rx="14" fill="#221c16" stroke="#3a3128"/>
+    <text x="18" y="30" font-size="11" font-weight="700" fill="#b3a792" letter-spacing=".1em">HR DATA</text>
+    <g>
+      <rect x="18" y="46" width="132" height="24" rx="6" fill="#2b241c"/>
+      <circle cx="31" cy="58" r="5" fill="#2fb36b"/><rect x="44" y="54" width="70" height="8" rx="4" fill="#4a4036"/>
+      <rect x="18" y="76" width="132" height="24" rx="6" fill="#2b241c"/>
+      <circle cx="31" cy="88" r="5" fill="#f4bf4f"/><rect x="44" y="84" width="84" height="8" rx="4" fill="#4a4036"/>
+      <rect x="18" y="106" width="132" height="24" rx="6" fill="#2b241c"/>
+      <circle cx="31" cy="118" r="5" fill="#ec6a5e"/><rect x="44" y="114" width="58" height="8" rx="4" fill="#4a4036"/>
+    </g>
+  </g>
+
+  <!-- hub -->
+  <g transform="translate(400 250)" filter="url(#sh)">
+    <circle r="72" fill="url(#hub)" stroke="#e07a3f" stroke-opacity=".5" stroke-width="2"/>
+    <circle r="88" fill="none" stroke="#e07a3f" stroke-opacity=".25" stroke-dasharray="3 8"/>
+    <path d="M0 -36 L26 -25 V0 C26 18 14 30 0 36 C-14 30 -26 18 -26 0 V-25 Z" fill="#f2ebdd"/>
+    <circle cy="-4" r="7" fill="#6e2a0e"/>
+    <rect x="-3" y="0" width="6" height="14" rx="2" fill="#6e2a0e"/>
+    <text y="58" font-size="14" font-weight="800" fill="#ffffff" text-anchor="middle">PathGate</text>
+  </g>
+
+  <!-- targets -->
+  <g font-size="13" font-weight="700" fill="#f2ebdd" filter="url(#sh)">
+    <g transform="translate(590 96)">
+      <rect width="170" height="56" rx="12" fill="#221c16" stroke="#3a3128"/>
+      <rect x="14" y="14" width="28" height="28" rx="7" fill="#2b5fb3"/>
+      <text x="54" y="26">Microsoft 365</text>
+      <text x="54" y="42" font-size="10.5" font-weight="500" fill="#b3a792">Entra ID · licences</text>
+    </g>
+    <g transform="translate(590 222)">
+      <rect width="170" height="56" rx="12" fill="#221c16" stroke="#3a3128"/>
+      <rect x="14" y="14" width="28" height="28" rx="14" fill="#2a9fd6"/>
+      <text x="54" y="26">Salesforce</text>
+      <text x="54" y="42" font-size="10.5" font-weight="500" fill="#b3a792">Provisioning · SAML</text>
+    </g>
+    <g transform="translate(590 348)">
+      <rect width="170" height="56" rx="12" fill="#221c16" stroke="#3a3128"/>
+      <rect x="14" y="14" width="28" height="28" rx="7" fill="#f2c48d"/>
+      <text x="54" y="26">Google Workspace</text>
+      <text x="54" y="42" font-size="10.5" font-weight="500" fill="#b3a792">Accounts · groups</text>
+    </g>
+  </g>
+
+  <!-- lifecycle pills -->
+  <g font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="232" y="440" width="96" height="30" rx="15" fill="#15302c" stroke="#2fb36b" stroke-opacity=".5"/>
+    <text x="280" y="460" fill="#7fe0a8">Joiner</text>
+    <rect x="352" y="440" width="96" height="30" rx="15" fill="#33290f" stroke="#f4bf4f" stroke-opacity=".5"/>
+    <text x="400" y="460" fill="#f4cf7a">Mover</text>
+    <rect x="472" y="440" width="96" height="30" rx="15" fill="#3a1d1a" stroke="#ec6a5e" stroke-opacity=".5"/>
+    <text x="520" y="460" fill="#f29a90">Leaver</text>
+  </g>
+  <text x="400" y="54" font-size="11" font-weight="700" fill="#b3a792" text-anchor="middle" letter-spacing=".14em">MULTI-TENANT IDENTITY · OPENIAM</text>
+</svg>
