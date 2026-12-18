@@ -68,7 +68,7 @@ export const experience = [
   {
     company: 'digital media factory AG',
     location: 'Switzerland (Remote)',
-    role: 'Senior Software Engineer',
+    role: 'Product Owner & Software Engineer',
     period: 'Sep 2025 – Present',
     points: [
       'Built a payroll automation tool (React, Node.js, Wise API) now used for internal payroll.',
