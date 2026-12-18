@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { profile } from '../data.js';
+import ThemeToggle from './ThemeToggle.jsx';
 
 const links = [
   { href: '#work', label: 'Work' },
@@ -26,16 +27,6 @@ export default function Nav() {
           <span className="brand-mark">DO</span>
           <span className="brand-name">{profile.name}</span>
         </a>
-        <button
-          className="nav-toggle"
-          aria-expanded={open}
-          aria-controls="nav-links"
-          onClick={() => setOpen((o) => !o)}
-        >
-          <span className="sr-only">Menu</span>
-          <span className="bar" />
-          <span className="bar" />
-        </button>
         <ul id="nav-links" className={`nav-links ${open ? 'is-open' : ''}`}>
           {links.map((l) => (
             <li key={l.href}>
@@ -46,6 +37,19 @@ export default function Nav() {
             <a className="btn btn--small" href={`mailto:${profile.email}`}>Get in touch</a>
           </li>
         </ul>
+        <div className="nav-tools">
+          <ThemeToggle />
+          <button
+            className="nav-toggle"
+            aria-expanded={open}
+            aria-controls="nav-links"
+            onClick={() => setOpen((o) => !o)}
+          >
+            <span className="sr-only">Menu</span>
+            <span className="bar" />
+            <span className="bar" />
+          </button>
+        </div>
       </div>
     </nav>
   );
